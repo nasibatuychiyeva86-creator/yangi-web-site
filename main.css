@@ -1,0 +1,54 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background-color: black;
+    
+}
+ul {
+    list-style-type: none;
+}
+.container {
+    width: 1240px;
+    margin-inline: auto;
+    padding-inline: 20px;
+}
+.hero {
+    padding-top: 169px;
+}
+.hero-list {
+    display: flex;
+    gap: 59px;
+    width: max-content;
+    margin-inline: auto;
+}
+.hero-item {
+    border: 1px solid #0F0F0F1F; 
+    padding: 10px;
+    padding: 130px 25px 15px 25px;
+    border-radius: 10px;
+    
+    position: relative;
+    background-color: #202020;
+
+}
+.p-nike{
+    color: #A8F604;
+}
+.p-desc {
+    color: #4C4C4C;
+}
+.hero-desc {
+    position: absolute;
+    top: -30%;
+    right: 0%;
+}
+.hero-button {
+    display: flex;
+    background-color: #4C4C4C;
+    padding-inline: 105px;
+    margin-top: 10px;
+    border: 1px solid #A8F604;
+    border-radius: 4px;
+}
